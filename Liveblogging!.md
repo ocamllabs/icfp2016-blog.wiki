@@ -4,7 +4,7 @@ Previous liveblogging for inspiration:
 * ICFP 2014 https://www.syslog.cl.cam.ac.uk/tag/liveblog/
 * Edward Yang's collection of notes: http://ezyang.tumblr.com/archive
 
-We will be using Canopy that hosts content from a GH wiki to make it super quick and easy. @avsm @engil are both working on getting Canopy ready for this.
+We will be using Canopy that hosts content from a GH wiki to make it super quick and easy. @avsm and @engil are both working on getting Canopy ready for this.
 
 You will also be able to share photos of the events by emailing them to us (in the process of setting this up).
 
