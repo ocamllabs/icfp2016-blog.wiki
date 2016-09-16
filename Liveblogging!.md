@@ -27,7 +27,9 @@ Depending on how you personally take notes, you may like to take brief notes dur
 
 ## Choosing talks
 
-Please assign yourselves to the issues (there is one issue per talk) that you would like to report on. I encourage everyone to report on each talk they attend (to some degree!) and I will be doing the same. Please assign yourselves to talks you are personally interested in, but also bear in mind that we would like to have a spread across the entire event and get a broad range.
+Please assign yourselves to the issues (there is one issue per talk) that you would like to report on. Each issue has corresponding labels for day, am/pm, track etc to help sorting.
+
+I encourage everyone to report on each talk they attend (to some degree!) and I will be doing the same. Please assign yourselves to talks you are personally interested in, but also bear in mind that we would like to have a spread across the entire event and get a broad range.
 
 When registering, you will have chosen a morning and afternoon session for each day - you will all have access to the each entire day of talks that you have registered for, and you will be able to attend other sessions easily - so don't worry if you end up covering a talk that you didn't originally register for.
 
